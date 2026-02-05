@@ -2,7 +2,7 @@
 
 Projeto de **Machine Learning** para agrupar armadores (PG) da NBA (2012-2017) em perfis semelhantes, utilizando **PySpark** e **K-Means**.
 
-## 🛠 Tecnologias
+## Tecnologias
 - **Python** & **PySpark** (Spark SQL e MLlib)
 - **K-Means** (Agrupamento) & **PCA** (Redução de dimensionalidade)
 - **Matplotlib** (Gráficos)
